@@ -1,0 +1,6 @@
+"use client";
+import { useSession } from "./../shell";
+import Screen from "../../src/screens/Roadmap";
+export default function Page() {
+  return <Screen {...useSession()} />;
+}
